@@ -1,0 +1,493 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Lawrence Moore - Creative Technologist - Developer, Designer, Tinkerer." />
+  <meta name="keywords" content="user experience, UX, AI, self-hosted, privacy" />
+  <meta name="author" content="Lawrence Moore" />
+
+  <title>AI Assistant - Self-Hosted Personal AI System</title>
+
+  <!-- favicon -->
+  <link
+          rel="shortcut icon"
+          type="image/x-icon"
+          href="assets/img/favicon.ico"
+  />
+
+  <!-- style css -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- modernizr js -->
+  <script src="assets/js/vendor/modernizr-2.8.3.min.js"></script>
+  <script
+          defer
+          src="https://umami-analytics-gamma-gray.vercel.app/script.js"
+          data-website-id="4ca1066f-69be-42ff-874a-ffb795298f91"
+  ></script>
+</head>
+
+<body>
+<!--[if lt IE 8]>
+<p class="browserupgrade">
+  You are using an <strong>outdated</strong> browser. Please
+  <a href="http://browsehappy.com/">upgrade your browser</a> to improve
+  your experience.
+</p>
+<![endif]-->
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+<!--[if lt IE 9]>
+<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+<!-- Loading Bar Start -->
+<div id="loading-wrap">
+  <div class="loading-effect"></div>
+</div>
+<!-- Loading Bar End -->
+<!-- Loading Bar End -->
+<!-- Header Section Start -->
+<header class="header-style-1 white-bg">
+  <div class="header-top active-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-xs-6 col-sm-6">
+          <div class="left">
+            <div class="logo">
+              <a href="index.html">Lawrence Moore UX+</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Header Space -->
+<div class="header-space"></div>
+<!-- Header Section End -->
+<!-- Breadcrumbs & Page Title Start -->
+<div class="breadcrumbs-title white-bg pt-90 pb-80">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12">
+        <div class="breadcrumbs-menu">
+          <h2>AI Assistant - Self-Hosted Personal AI System</h2>
+          <ul class="clearfix">
+            <li>Case Study</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Breadcrumbs & Page Title End -->
+<!-- Blog Section Start -->
+<div class="blog-area blog-details white-bg pt-40 pb-120 clearfix">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12 col-sm-8 col-md-9 mobi-mb-50">
+        <div class="blog-post clearfix pr-20">
+          <div class="thumb mb-60">
+            <figure>
+              <img
+                      class="case-study-image"
+                      src="assets/img/ai-assistant/hero-image.webp"
+                      alt="AI Assistant - Self-Hosted Personal AI System Architecture"
+              />
+              <figcaption class="case-study-caption">
+                AI Assistant System Architecture
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-xs-12 col-sm-4 col-md-3 mobile-highlights">
+            <div class="sidebar white-bg">
+              <div class="widget mb-45">
+                <ul class="case-study-highlights">
+                  <li>
+                    <h4 class="text-center">Case Study Highlights:</h4>
+                  </li>
+                  <li>
+                    <h5>
+                      Role:
+                      <span class="font-style-normal">Full Stack Developer & AI Systems Architect</span>
+                    </h5>
+                  </li>
+                  <li>
+                    <span>Self-Hosted AI Infrastructure</span> – Deployed Claude Code CLI on Mac Mini with Tailscale for zero-trust remote access, eliminating cloud vendor lock-in and per-token API costs.
+                  </li>
+                  <li>
+                    <span>Privacy-First Communication Layer</span> – Integrated ntfy for self-hosted notifications and Google Pub/Sub for bidirectional calendar sync, keeping sensitive data out of third-party services.
+                  </li>
+                  <li>
+                    <span>Multi-Agent Orchestration</span> – Designed Research → Execute → Review workflow with file-based workspace coordination and convention-based boundaries (ai-workspace/ with MCP server gating).
+                  </li>
+                  <li>
+                    <span>Full-Stack Integration</span> – Built with Next.js 14+, FastAPI backend, WebSocket real-time chat, APScheduler for task automation, and dual ORM architecture (Prisma/SQLAlchemy).
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="blog-text plr-50 mb-70">
+            <h3>Background:</h3>
+            <p>
+              As AI assistants become increasingly powerful, most solutions force users into a difficult tradeoff: accept vendor lock-in and privacy compromises, or forgo AI assistance altogether. Tools like OpenClaw and cloud-based AI platforms require sending personal data, tasks, and communications through third-party infrastructure—with ongoing per-token costs and limited visibility into how data is processed or stored.
+            </p>
+            <p>
+              For privacy-conscious users who want the benefits of AI task management, calendar integration, and intelligent automation, the existing options are inadequate. Self-hosting offers control, but most implementations lack the polish, security, and remote access capabilities needed for daily use.
+            </p>
+
+            <h4>Problem</h4>
+            <p>
+              How do you build a personal AI assistant that is:
+            </p>
+            <ul class="blog-list">
+              <li><b>Truly private</b> – All processing happens on your own hardware</li>
+              <li><b>Accessible anywhere</b> – Secure remote access without exposing services to the public internet</li>
+              <li><b>Cost-effective</b> – No per-token API charges or vendor subscriptions</li>
+              <li><b>Practical</b> – Real calendar sync, notifications, and task automation that actually work</li>
+            </ul>
+            <p>
+              The challenge isn't just running Claude locally—it's architecting a complete system with secure networking, real-time communication, and integration with existing productivity tools, all while maintaining strict privacy boundaries.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/cloud-vs-selfhosted.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/cloud-vs-selfhosted.webp"
+                        alt="Comparison: Cloud AI Assistant vs Self-Hosted AI Assistant"
+                />
+                <figcaption class="case-study-caption">
+                  Cloud AI vs Self-Hosted: Privacy and Control Tradeoffs (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <br /><br />
+
+            <h4>Architecture Overview:</h4>
+
+            <p>
+              The AI Assistant is built as a distributed system with clear separation of concerns. A Mac Mini serves as the dedicated AI host, running Claude Code CLI as a subprocess managed by a Python FastAPI backend. The frontend is a Next.js 14+ application with real-time WebSocket communication, enabling instant chat interactions without polling.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/system-architecture.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/system-architecture.webp"
+                        alt="System Architecture Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  System Architecture: Mac Mini, Tailscale Network, Client Devices, and External Services (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <h5 class="blog-subsection">Key Architectural Decisions:</h5>
+
+            <p><b>1. Subscription Model Over API Calls</b></p>
+            <p>
+              By using Claude Code CLI instead of the Anthropic API, the system operates on a flat subscription cost rather than per-token charges. This makes heavy AI usage economically viable for personal projects and eliminates cost anxiety when processing large contexts or running multi-agent workflows.
+            </p>
+
+            <p><b>2. Local Database for AI Memory & Observability</b></p>
+            <p>
+              SQLite stores all conversation history, task data, and AI memory locally on the Mac Mini. This design choice provides multiple critical advantages: complete privacy (memory never leaves your hardware), full editability (direct database access for corrections or cleanup), deep observability (inspect exactly what the AI remembers and why), and debugging capabilities (audit conversation flows and agent decisions). Unlike cloud AI services where memory is opaque and vendor-controlled, this approach gives users complete ownership and transparency over their AI's knowledge base.
+            </p>
+            <p>
+              The system uses a dual ORM architecture—Prisma for frontend operations (TypeScript type safety, migrations) and SQLAlchemy for backend persistence—allowing each layer to leverage its ecosystem's strengths while maintaining a single source of truth.
+            </p>
+
+            <p><b>3. Workspace Boundaries & MCP Integration</b></p>
+            <p>
+              The system establishes convention-based security boundaries: Claude has full autonomy within <code>ai-workspace/</code>, but all external access (file systems, APIs, databases) is mediated through Model Context Protocol (MCP) servers. This creates a sandboxed environment where AI operations are predictable and auditable.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/workspace-boundaries.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/workspace-boundaries.webp"
+                        alt="Workspace Boundary Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  Workspace Boundaries: ai-workspace/ (full AI access) vs External Resources (MCP gated) (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <br /><br />
+
+            <h4>Secure Communication Layer:</h4>
+
+            <h5 class="blog-subsection">The Challenge of Remote Access:</h5>
+            <p>
+              Self-hosting AI on a Mac Mini solves privacy and cost concerns, but introduces a critical challenge: how do you access it securely from anywhere without exposing services to the public internet? Traditional solutions—port forwarding, VPNs, or cloud proxies—either create security vulnerabilities or reintroduce third-party dependencies.
+            </p>
+
+            <h5 class="blog-subsection">Tailscale for Zero-Trust Networking:</h5>
+            <p>
+              The system uses Tailscale to create a private mesh network between the Mac Mini and client devices. This enables flexible interaction modes:
+            </p>
+            <ul class="blog-list">
+              <li><b>Chat interface anywhere</b> – Open the Next.js web app on laptop or phone from any location (coffee shop, office, travel) and interact with the AI in real-time</li>
+              <li><b>Calendar-first workflow</b> – Skip the chat entirely and simply add events to Google Calendar; the system picks them up via Pub/Sub and creates corresponding tasks automatically</li>
+              <li><b>No public exposure</b> – The Mac Mini never accepts inbound connections from the internet</li>
+              <li><b>Device isolation</b> – The AI runs on dedicated hardware, separated from personal devices</li>
+              <li><b>Zero-trust architecture</b> – Each device authenticates independently; compromising one doesn't expose others</li>
+            </ul>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/tailscale-network.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/tailscale-network.webp"
+                        alt="Tailscale Network Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  Tailscale Network: Secure mesh network with multiple interaction paths (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <h5 class="blog-subsection">Self-Hosted Notifications with ntfy:</h5>
+            <p>
+              Unlike OpenClaw and similar tools that route notifications through third-party services, this system uses ntfy.sh for completely private push notifications. Task reminders, AI completions, and calendar alerts are sent directly through ntfy without exposing notification content to external providers. This keeps sensitive information—meeting titles, task descriptions, AI-generated summaries—private and under user control.
+            </p>
+
+            <h5 class="blog-subsection">Google Pub/Sub for Calendar Sync:</h5>
+            <p>
+              Bidirectional Google Calendar integration uses Pub/Sub for real-time event synchronization. When a task is created in the chat interface, it immediately appears as a calendar event with intelligent timezone handling. Conversely, when calendar events are created or modified, they trigger webhooks that create or update corresponding tasks in the system. This creates a seamless experience where the AI assistant and calendar stay perfectly synchronized without polling or manual intervention, giving users complete flexibility in how they interact with the system.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/calendar-sync-flow.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/calendar-sync-flow.webp"
+                        alt="Calendar Sync Flow Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  Bidirectional Calendar Sync: Chat ↔ FastAPI ↔ SQLite ↔ Google Calendar (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <br /><br />
+
+            <h4>Multi-Agent Orchestration:</h4>
+
+            <h5 class="blog-subsection">Beyond Single-Agent Interactions:</h5>
+            <p>
+              While the chat interface provides direct AI interaction for simple tasks, complex operations require coordinating multiple specialized agents. The system implements a Research → Execute → Review workflow inspired by Anthropic's agentic patterns, where each phase is handled by a dedicated Claude instance with specific instructions and context.
+            </p>
+
+            <h5 class="blog-subsection">File-Based Workspace Coordination:</h5>
+            <p>
+              Rather than using complex message queues or state management systems, agents coordinate through the filesystem within <code>ai-workspace/</code>. The Research agent writes findings and plans to structured files, the Execute agent reads those plans and writes implementation artifacts, and the Review agent validates outputs against success criteria. This approach provides several advantages:
+            </p>
+            <ul class="blog-list">
+              <li><b>Transparency</b> – Every agent decision and handoff is visible as a file in the workspace</li>
+              <li><b>Debuggability</b> – When workflows fail, you can inspect exactly where and why by reading intermediate artifacts</li>
+              <li><b>Resumability</b> – Interrupted workflows can pick up from the last completed stage</li>
+              <li><b>Simplicity</b> – No distributed systems complexity; just files and conventions</li>
+            </ul>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/multi-agent-workflow.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/multi-agent-workflow.webp"
+                        alt="Multi-Agent Workflow Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  Multi-Agent Workflow: Research → Execute → Review with file-based coordination (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <h5 class="blog-subsection">Task Scheduling & Automation:</h5>
+            <p>
+              APScheduler manages recurring and one-time tasks with cron expressions. Users can create tasks through natural language ("Remind me to review the budget every Monday at 9am"), and the system translates this into scheduled jobs that trigger agent workflows, send notifications via ntfy, or update calendar events—all while maintaining the complete audit trail in SQLite.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/task-scheduling-flow.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/task-scheduling-flow.webp"
+                        alt="Task Scheduling Sequence Diagram"
+                />
+                <figcaption class="case-study-caption">
+                  Task Scheduling Flow: Natural language → APScheduler → Agent workflow → Notifications (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <br /><br />
+
+            <h4>Results & Conclusion:</h4>
+
+            <h5 class="blog-subsection">What Was Achieved:</h5>
+            <p>
+              The AI Assistant prototype demonstrates that personal AI assistance doesn't require sacrificing privacy, control, or economic viability. The complete system runs entirely on self-hosted infrastructure with:
+            </p>
+            <ul class="blog-list">
+              <li><b>Zero per-token costs</b> – Subscription-based Claude Code CLI eliminates usage anxiety</li>
+              <li><b>Complete privacy</b> – All data, conversations, and memory remain on personal hardware</li>
+              <li><b>Practical functionality</b> – Real-time chat, bidirectional calendar sync, scheduled tasks, and multi-channel notifications</li>
+              <li><b>Secure remote access</b> – Tailscale enables access from any device without public exposure</li>
+              <li><b>Full transparency</b> – Local SQLite database provides complete observability and editability of AI memory</li>
+            </ul>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/chat-interface-screenshot.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/chat-interface-screenshot.webp"
+                        alt="Chat Interface and Calendar Sync Screenshot"
+                />
+                <figcaption class="case-study-caption">
+                  Chat Interface: Task creation automatically synced to Google Calendar (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+
+            <h5 class="blog-subsection">Technical Insights:</h5>
+            <p>
+              Building this system required making deliberate architectural tradeoffs:
+            </p>
+            <ul class="blog-list">
+              <li><b>Simplicity over scalability</b> – File-based agent coordination and SQLite are sufficient for personal use and dramatically simpler than distributed systems alternatives</li>
+              <li><b>Convention over configuration</b> – The <code>ai-workspace/</code> boundary and MCP gating provide security without complex permission systems</li>
+              <li><b>Privacy over convenience</b> – Self-hosting requires infrastructure management but delivers complete data ownership</li>
+              <li><b>Cost predictability over flexibility</b> – Subscription model limits LLM choice but eliminates billing surprises</li>
+            </ul>
+
+            <h5 class="blog-subsection">Next Steps:</h5>
+            <p>
+              Current development focuses on refining agent prompts for more reliable multi-step workflows, expanding MCP server integrations (email, file systems, external APIs), and improving the mobile experience for on-the-go task creation. The system serves as both a daily-use tool and a testbed for exploring agentic AI patterns in privacy-preserving contexts.
+            </p>
+
+            <a
+                    class="venobox"
+                    data-gall="gall-img"
+                    href="assets/img/ai-assistant/dashboard-screenshot.webp"
+            >
+              <figure>
+                <img
+                        class="case-study-image"
+                        src="assets/img/ai-assistant/dashboard-screenshot.webp"
+                        alt="Dashboard Screenshot"
+                />
+                <figcaption class="case-study-caption">
+                  Dashboard: Task list, AI interactions, and calendar events (Placeholder Image)
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+        </div>
+        <!-- Single Post End -->
+      </div>
+      <div class="col-xs-12 col-sm-4 col-md-3 desktop-highlights">
+        <div class="sidebar white-bg">
+          <div class="widget mb-45">
+            <ul class="case-study-highlights">
+              <li>
+                <h4 class="text-center">Case Study Highlights:</h4>
+              </li>
+              <li>
+                <h5>
+                  Role:
+                  <span class="font-style-normal">Full Stack Developer & AI Systems Architect</span>
+                </h5>
+              </li>
+              <li>
+                <span>Self-Hosted AI Infrastructure</span> – Deployed Claude Code CLI on Mac Mini with Tailscale for zero-trust remote access, eliminating cloud vendor lock-in and per-token API costs.
+              </li>
+              <li>
+                <span>Privacy-First Communication Layer</span> – Integrated ntfy for self-hosted notifications and Google Pub/Sub for bidirectional calendar sync, keeping sensitive data out of third-party services.
+              </li>
+              <li>
+                <span>Multi-Agent Orchestration</span> – Designed Research → Execute → Review workflow with file-based workspace coordination and convention-based boundaries (ai-workspace/ with MCP server gating).
+              </li>
+              <li>
+                <span>Full-Stack Integration</span> – Built with Next.js 14+, FastAPI backend, WebSocket real-time chat, APScheduler for task automation, and dual ORM architecture (Prisma/SQLAlchemy).
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- Sidebar End -->
+    </div>
+  </div>
+</div>
+<!-- Blog Section End -->
+<!-- Footer Section Start -->
+<footer>
+  <!-- /.Widget Area End -->
+  <div class="copyright black-bg ptb-15">
+    <div class="container">
+      <div class="row">
+        <div class="col-xs-12 text-center">
+          <div class="text">
+            <p>&copy; 2025 Lawrence Moore</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- Footer Section End -->
+
+<!-- All JS Here -->
+<!-- jQuery Latest Version -->
+<script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="assets/js/bootstrap.min.js"></script>
+<!-- Plugins JS -->
+<script src="assets/js/plugins.js"></script>
+<!-- main JS -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>
